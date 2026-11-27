@@ -1,0 +1,51 @@
+{
+  "question": "Que signifie le voyant orange de la baie SAN ?",
+  "document_id": "SAN-MAN-001",
+  "text_hits": [
+    {
+      "page": 5,
+      "element_id": "page_05_text",
+      "score": 0.5634175689309191,
+      "excerpt": "4. Voyants, evenements et interpretation\n\n\n\n\n\n FIG-04 : signification uniquement conventionnelle dans le simulateur SAN-LAB 2000 ; ne pas extrapoler a\n\n un SAN reel.\n\n\n  Code          Etat           Signification pour le simulateur           Reponse documentaire\n\n\n   AL-01        Orange     Chemin FC degrade                            Verifier DIAG-FC-01 et FIG-02\n\n\n   AL-02        Orange      Disque en pre-alerte                       Consulter FIG-03 et DISC-02\n\n\n   AL-03        Rouge      Volume indisponible                      Escalade prioritaire au responsable SAN\n\n\n   AL-04        Orange      Capacite libre faible                        Consulter tendances et politique capacite\n\n\n   AL-00         Vert          Etat nominal declare                   Aucune action preventive imposee\n\n\n\n Interpretation d une photographie\n\n Exemple de question : « Le voyant orange est allume : quelle est la cause ? » Une photographie du voyant\n\n ne suffit PAS a identifier la cause. MaintiDoc doit demander le code d’alarme, le modele et le contexte du\n\n panneau, puis confronter ces elements aux documents autorises.\n\n Reference : ALARM-TAB-01 et FIG-04.\n\n\n\n\n\nSAN-MAN-001  | MaintiDoc  | Manuel pedagogique fictif                                                             Page 5"
+    },
+    {
+      "page": 2,
+      "element_id": "page_02_text",
+      "score": 0.47743826595701866,
+      "excerpt": "1. Presentation et perimetre\n\n Le SAN-LAB 2000 est une baie de stockage fictive a deux controleurs (A et B). Deux fabrics Fibre Channel\n\n independantes relient les hotes aux ports de la baie. Le stockage est expose sous forme de volumes\n\n logiques (LUN).\n\n\n  Champ                          Valeur pedagogique\n\n\n   Equipement                  SAN-LAB 2000 (fictif)\n\n\n   Controleurs                 A et B, haute disponibilite conceptuelle\n\n\n   Connectivite                  2 fabrics FC A/B ; zoning et LUN masking\n\n\n   Protection donnees             Groupe de disques protege ; details RAID non specifies\n\n\n   Supervision                       Etat controleurs, disques, ports, chemins et capacite\n\n\n   Exclusions                   Aucune instruction de remplacement a chaud ni modification de zoning en production\n\n\n\n Regles prealables\n\n Verifier l’identifiant de baie, les numeros de serie, la version du micrologiciel, les autorisations d’acces et\n\n l’existence d’une sauvegarde / politique de protection avant toute action modifiant l’environnement.\n\n\n\n\n\n FIG-01 : schema logique. Les lignes illustrent des chemins de communication et non un cablage\n\n constructeur reel.\n\n\n\n\n\nSAN-MAN-001  | MaintiDoc  | Manuel pedagogique fictif                                                             Page 2"
+    },
+    {
+      "page": 5,
+      "element_id": "p05_table_01",
+      "score": 0.4340961420277532,
+      "excerpt": "| col_1   | col_2   | col_3                         | col_4                                 |\n|:--------|:--------|:------------------------------|:--------------------------------------|\n| Code    | Etat    | Significationpourlesimulateur | Reponsedocumentaire                   |\n| AL01    | Orange  | CheminFCdegrade               | Verifier DIAG -FC -01 et FIG -02      |\n| -       |         |                               |                                       |\n| AL02    | Orange  | Disque en pre-alerte          | Consulter FIG -03 et DISC -02         |\n| -       |         |                               |                                       |\n| AL03    | Rouge   | Volumeindisponible            | EscaladeprioritaireauresponsableSAN   |\n| -       |         |                               |                                       |\n| AL04    | Orange  | Capacitelibrefaible           | Consultertendancesetpolitiquecapacite |\n| -       |         |                               |                                       |\n| AL00    | Vert    | Etatnominaldeclare            | Aucuneactionpreventiveimposee         |\n| -       |         |                               |                                       |"
+    },
+    {
+      "page": 6,
+      "element_id": "page_06_text",
+      "score": 0.397823765302942,
+      "excerpt": "5. Workflow de maintenance et securite\n\n\n\n\n\n FIG-05 : circuit documentaire de traitement d’une alerte. La validation humaine precede toute action\n\n externe.\n\n Procedure standard non intrusive - PROC-SAN-01\n\n 1. Enregistrer date/heure, identifiant de baie, composant et code alarme. 2. Verifier le perimetre affecte\n\n (hotes, volumes, groupe). 3. Rechercher les passages et figures pertinents dans le manuel. 4. Consulter les\n\n evenements et interventions anterieures. 5. Preciser preuves, limites et hypotheses. 6. Preparer un\n\n brouillon de ticket. 7. Attendre l’approbation explicite pour la creation effective du ticket.\n\n Arret et escalade\n\n En cas de perte d’acces aux volumes, risque sur l’integrite des donnees, alertes contradictoires ou\n\n information insuffisante, arreter le diagnostic automatise et escalader vers un technicien habilite. Ne pas\n\n executer de commande destructive, de failover ou de reconfiguration depuis l’assistant.\n\n\n   Operation                                                  Autorisation dans MaintiDoc\n\n\n   Lire documentation et journaux autorises                   Oui, avec controle d’acces\n\n\n   Preparer un ticket                                          Oui, sous forme de brouillon\n\n\n   Creer un ticket                                      Seulement apres app"
+    }
+  ],
+  "image_hits": [
+    {
+      "page": 5,
+      "figure_id": "FIG-04",
+      "image_path": "maintidoc_san_extraction\\images\\p05_image_01.png",
+      "clip_score": 0.21093900501728058
+    },
+    {
+      "page": 3,
+      "figure_id": "FIG-02",
+      "image_path": "maintidoc_san_extraction\\images\\p03_image_01.png",
+      "clip_score": 0.20752590894699097
+    },
+    {
+      "page": 6,
+      "figure_id": "FIG-05",
+      "image_path": "maintidoc_san_extraction\\images\\p06_image_01.png",
+      "clip_score": 0.17219512164592743
+    }
+  ],
+  "warning": "Preuves candidates non validées : vérifier les pages, figures et assertions."
+}
